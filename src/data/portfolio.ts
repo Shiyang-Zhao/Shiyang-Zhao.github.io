@@ -12,7 +12,7 @@ const about = {
   role: "Software Engineer",
   motto: "Learning and Labor",
   description:
-    "Master's in CS at UIUC, focused on software engineering and machine learning",
+    "Software Engineer with a Master's in Computer Science from UIUC, specializing in backend development and distributed systems",
   resume: resumePDF,
   transcript: transcriptPDF,
   social: {
@@ -30,7 +30,7 @@ const education = [
     startDate: "08/2024",
     endDate: "12/2025",
     GPA: "3.8/4.0",
-    honor: ["Coming soon"],
+    honor: ["Summa Cum Laude"],
   },
   {
     university: "Arizona State University",
@@ -58,18 +58,21 @@ const work = [
     endDate: "Present",
     location: "Champaign, IL 61820",
     description: [
-      "Containerized satellite network components with Docker and deployed them on Kubernetes to orchestrate and manage 100+ distributed simulation workloads",
-      "Designed and ran large-scale simulations of 100+ dynamic LEO satellites and 20 ground stations in StarryNet to evaluate latency, bandwidth, and routing under realistic orbital motion",
-      "Built a modular BandwidthManager in StarryNet using Python, Docker, and iperf3 to support adaptive ISL bandwidth allocation modes",
-      "Implemented demand-aware allocation strategies, reducing energy usage by 25% while keeping latency within 10% of baseline across 50+ simulations"
+      "Orchestrated 300+ containerized workloads for satellite network simulations using Docker and Kubernetes, automating provisioning, network configuration, and cleanup",
+      "Built a multithreaded Python monitoring module to analyze TCP/UDP throughput with iperf3 and detect underutilized links through sliding-window aggregation",
+      "Developed a modular bandwidth controller with two interchangeable algorithms that adjust bandwidth between satellites based on traffic demand",
+      "Automated benchmarking across 50+ simulations, demonstrating a 25% reduction in energy consumption while keeping latency within 10% of baseline"
     ],
     skills: [
-      "Inter-Satellite Links (ISLs)",
-      "Dynamic Bandwidth Allocation",
       "Python",
       "Docker",
       "Kubernetes",
-      "iperf3 (TCP/UDP)",
+      "Multithreading",
+      "TCP/UDP",
+      "iperf3",
+      "Sliding Window",
+      "Dynamic Bandwidth Allocation",
+      "Performance Benchmarking",
     ]
   },
   {
@@ -89,12 +92,14 @@ const work = [
     skills: [
       "Python",
       "JavaScript",
+      "Flask",
       "Node.js",
       "Express.js",
-      "React.js",
-      "Next.js",
-      "AWS",
+      "RESTful APIs",
+      "Microservices",
       "PostgreSQL",
+      "AWS",
+      "Terraform",
     ],
   },
   {
@@ -118,11 +123,11 @@ const work = [
       "TypeScript",
       "Spring Boot",
       "Django",
-      "Node.js",
       "React.js",
-      "AWS",
-      "MySQL",
+      "Next.js",
       "PostgreSQL",
+      "Microservices",
+      "AWS",
       "Selenium",
       "Jenkins",
     ],
@@ -167,7 +172,7 @@ const projects = [
       "Zustand",
     ],
     sourceCode: "https://github.com/krishauser/GEMstack/pulls?q=is%3Apr+is%3Aclosed+author%3AShiyang-Zhao",
-    livePreview: "https://github.com/krishauser/GEMstack/pulls?q=is%3Apr+is%3Aclosed+author%3AShiyang-Zhao",
+    livePreview: "",
   },
   {
     name: "RainStorm",
@@ -185,7 +190,7 @@ const projects = [
       "Socket Programming",
     ],
     sourceCode: "https://github.com/Shiyang-Zhao/rainstorm",
-    livePreview: "https://github.com/Shiyang-Zhao/rainstorm",
+    livePreview: "",
   },
   // {
   //   name: "Metasphere",
@@ -203,7 +208,7 @@ const projects = [
   //     "Selenium",
   //   ],
   //   sourceCode: "https://github.com/Shiyang-Zhao/metasphere",
-  //   livePreview: "https://github.com/Shiyang-Zhao/metasphere",
+  //   livePreview: "",
   // },
   // {
   //   name: "EmploVerse",
@@ -217,12 +222,12 @@ const projects = [
   //     "Java",
   //     "Spring Boot",
   //     "Next.js",
-  //     "WebScket",
+  //     "WebSocket",
   //     "MySQL",
   //     "AWS",
   //   ],
   //   sourceCode: "https://github.com/Shiyang-Zhao/emploverse",
-  //   livePreview: "https://github.com/Shiyang-Zhao/emploverse",
+  //   livePreview: "",
   // },
 ];
 

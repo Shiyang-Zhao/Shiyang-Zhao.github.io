@@ -42,26 +42,49 @@ export default function Projects() {
               </div>
 
               <div className="mt-4 flex gap-4 text-[var(--clr-primary)] text-sm items-center">
-                <Link
-                  href={project.sourceCode}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="GitHub Source"
-                  className="flex items-center gap-1 hover:opacity-80"
-                >
-                  <FaGithub size={16} />
-                  <span>Code</span>
-                </Link>
-                <Link
-                  href={project.livePreview}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="Live Preview"
-                  className="flex items-center gap-1 hover:opacity-80"
-                >
-                  <FiExternalLink size={16} />
-                  <span>Live</span>
-                </Link>
+                {project.sourceCode ? (
+                  <Link
+                    href={project.sourceCode}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub Source"
+                    className="flex items-center gap-1 hover:opacity-80"
+                  >
+                    <FaGithub size={16} />
+                    <span>Code</span>
+                  </Link>
+                ) : (
+                  <span
+                    className="flex items-center gap-1 text-gray-400 cursor-not-allowed"
+                    title="Source code unavailable"
+                    aria-disabled="true"
+                  >
+                    <FaGithub size={16} />
+                    <span>Code</span>
+                  </span>
+                )}
+
+                {project.livePreview ? (
+                  <Link
+                    href={project.livePreview}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Live Preview"
+                    className="flex items-center gap-1 hover:opacity-80"
+                  >
+                    <FiExternalLink size={16} />
+                    <span>Live</span>
+                  </Link>
+                ) : (
+                  <span
+                    className="flex items-center gap-1 text-gray-400 cursor-not-allowed"
+                    title="Live preview unavailable"
+                    aria-disabled="true"
+                  >
+                    <FiExternalLink size={16} />
+                    <span>Live</span>
+                  </span>
+                )}
               </div>
             </div>
           ))}
